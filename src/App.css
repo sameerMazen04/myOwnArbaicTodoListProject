@@ -1,38 +1,39 @@
+*{
+  font-family: 'FontRakkas' ;
+  background-color: 'primary' !important 
+
+}
+body{
+}
+
 .App {
   text-align: center;
+font-family: 'FontRakkas';
+}
+.events-btns{
+  transition: all .2s !important;
+  color: "primary" !important;
+
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.events-btns:hover{
+  background-color: #c5c5c5 !important;
+  box-shadow: 0 7px 7px rgba(0, 0, 0, 0.4);
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.toDoCard{
+  font-family: FontRakkas;
+
+  transition: all .2s !important;
+}
+.toDoCard:hover{
+  padding-bottom: 10px;
+    padding-top: 10px;
+  box-shadow: 0 7px 7px rgba(0, 0, 0, 0.4);
+
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+@font-face {
+  font-family:FontRakkas ;
+  src: url("/public/fonts/Rakkas-Regular.ttf");
 }
